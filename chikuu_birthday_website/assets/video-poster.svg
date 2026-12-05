@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+ <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9d7e5"/><stop offset="1" stop-color="#d987ad"/></linearGradient></defs>
+ <rect width="1280" height="720" fill="url(#g)"/>
+ <text x="640" y="330" text-anchor="middle" font-family="Georgia,serif" font-size="76" fill="#7f4562">A little video for Chikuu</text>
+ <text x="640" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" fill="#965c78">Press play to relive the moment</text>
+ <text x="640" y="550" text-anchor="middle" font-size="72" fill="#fff">♥</text>
+</svg>
